@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# 设置 Hugo 版本（满足 PaperMod v0.146.0+ 的硬性要求）
-HUGO_VERSION="${HUGO_VERSION:-0.146.0}"
+# 设置 Hugo 版本（满足 PaperMod 当前版本的硬性要求）
+HUGO_VERSION="${HUGO_VERSION:-0.158.0}"
 
 # 1. 优化：改用 curl 下载 PaperMod 主题的压缩包并解压（秒级完成，绝不卡死）
 THEME_DIR="themes/PaperMod"
